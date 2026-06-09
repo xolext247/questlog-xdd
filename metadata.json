@@ -1,0 +1,6 @@
+{
+  "name": "QuestLog RPG",
+  "description": "An RPG-themed goal tracker where subjects are worlds, topics are dungeons, and tasks are quests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
